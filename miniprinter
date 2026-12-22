@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Launch the GUI (or pass CLI args after "cli", e.g. ./miniprinter cli --text hi)
+DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+if [ ! -x "$DIR/.venv/bin/python" ]; then
+  python3 -m venv "$DIR/.venv" && "$DIR/.venv/bin/pip" install -q -r "$DIR/requirements.txt"
+fi
+if [ "$1" = "cli" ]; then shift; exec "$DIR/.venv/bin/python" -W ignore "$DIR/cli.py" "$@"; fi
+exec "$DIR/.venv/bin/python" -W ignore "$DIR/gui.py" "$@"
