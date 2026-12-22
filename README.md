@@ -2,7 +2,7 @@
 
 Print text and images on an **MXW01** Bluetooth thermal mini printer from Linux, with a GUI and live print preview.
 
-**Printer:** [MXW01 mini printers on AliExpress](https://www.aliexpress.com/w/wholesale-mxw01-printer.html) (check that the listing says MXW01; other models use different protocols)
+**Printer:** [example listing on AliExpress](https://www.aliexpress.com/item/1005006892268252.html), featured in AliExpress's [MXW01 article](https://www.aliexpress.com/s/wiki-ssr/article/mxw01-printer). Sellers rarely state the model, so ask before buying: the printer's Bluetooth name should start with `MXW01`, as other models use different protocols.
 
 ## How to run
 
